@@ -12,6 +12,7 @@ límbica (LSI), y genera las figuras de la memoria.
 ## Requisitos
 - MATLAB R2025b con Signal Processing Toolbox.
 - Sistema de adquisición: OT Bioelettronica Due+ Pro (OT BioLab).
+- Python 3.12.10
 
 ## Estructura del repositorio
 ```
@@ -19,6 +20,8 @@ P1/   scripts del paciente 1  [P1.m]
 P2/   ...
 ...
 P8/
+analisis_no_supervisado_conjunto.py
+analisis_puntuales.es
 ```
 
 ## Datos de entrada
@@ -43,6 +46,8 @@ repeticiones y guarda tablas (.csv) y figuras (.png) de ese paciente. El archivo
 
 Los scripts difieren entre pacientes (versión, señal de segmentación, método de
 cadera) para adaptarse a los problemas de cada registro.
+
+Los scripts de python ayudan a explorar si las repeticiones de la pierna intervenida y de la sana se distinguen por la forma del movimiento y de la activación.
 
 ## Cita
 Rego Falagán, E. (2026). *Análisis electromiográfico y cinemático en pacientes
