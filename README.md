@@ -7,7 +7,7 @@ Código del Trabajo Fin de Máster de Esther Rego Falagán
 Procesa señales de EMG de superficie e IMU registradas durante las tareas
 sit-to-stand y step-up, calcula la actividad muscular normalizada (%MVC),
 el rango de movimiento (ROM) de cadera y rodilla y el índice de simetría
-límbica (LSI), y genera las figuras de la memoria.
+límbica (LSI), y genera las figuras de la memoria. Además, se explorar, mediante análisis no supervisado de las curvas completas y de variables puntuales, si las repeticiones de la pierna intervenida y de la sana se distinguen por la forma del movimiento y de la activación.
 
 ## Requisitos
 - MATLAB R2025b con Signal Processing Toolbox.
